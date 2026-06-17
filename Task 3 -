@@ -1,0 +1,45 @@
+# Task 3 - Web Application Security
+
+## Tools Used
+- DVWA (Damn Vulnerable Web App)
+- Burp Suite
+- Wireshark
+- Browser DevTools
+
+## What is DVWA?
+DVWA is a deliberately vulnerable web application used for 
+practicing web security attacks in a safe environment.
+
+## SQL Injection
+- Injecting malicious SQL code into input fields
+- Used to extract usernames and passwords from database
+- Prevention: Use Prepared Statements
+
+## Cross-Site Scripting (XSS)
+- Stored XSS: malicious script saved in database
+- Reflected XSS: script injected via URL parameters
+- Prevention: Input Validation & Content Security Policy (CSP)
+
+## Cross-Site Request Forgery (CSRF)
+- Tricks user into performing unwanted actions
+- Example: changing password without user knowing
+- Prevention: CSRF tokens
+
+## File Inclusion Attacks
+- Local File Inclusion (LFI): reads sensitive files on server
+- Remote File Inclusion (RFI): executes malicious remote code
+- Prevention: Validate and sanitize file paths
+
+## Burp Suite
+- Web proxy tool for intercepting HTTP requests
+- Used to modify login requests
+- Intruder tool for fuzzing/brute forcing
+
+## Web Security Headers
+- Checked using securityheaders.com
+- Important headers: CSP, X-Frame-Options, HSTS
+
+## Key Concepts Learned
+- OWASP Top 10 vulnerabilities
+- How attackers exploit web applications
+- How to prevent common web vulnerabilities
